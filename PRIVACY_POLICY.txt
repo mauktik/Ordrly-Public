@@ -1,0 +1,109 @@
+PRIVACY POLICY FOR ORDRLY
+
+Last Updated: January 19, 2026
+
+1. INTRODUCTION
+
+This Privacy Policy describes how Ordrly ("we", "our", or "us") collects, uses, and shares information when you use our mobile application ("App"). By using Ordrly, you agree to the collection and use of information in accordance with this policy.
+
+2. INFORMATION WE COLLECT
+
+2.1 Account Information
+When you create an account, we collect:
+- Email address
+- Display name
+- Password (stored securely using industry-standard hashing)
+
+2.2 User-Generated Content
+We collect content you create while using the App:
+- Grocery lists and items
+- Household names and membership information
+- Store names and preferences
+- Item check-off history (used for Smart Sort feature)
+
+2.3 Automatically Collected Information
+We may automatically collect:
+- Device type and operating system version
+- App usage patterns (for improving the service)
+- Error logs and crash reports
+
+3. HOW WE USE YOUR INFORMATION
+
+We use the information we collect to:
+- Provide, maintain, and improve the App
+- Enable household sharing and collaboration features
+- Personalize your experience (e.g., Smart Sort based on shopping patterns)
+- Send important notices about the App
+- Respond to your requests and support inquiries
+
+4. DATA SHARING AND DISCLOSURE
+
+4.1 Household Members
+When you join a household, other members of that household can see:
+- Your display name
+- Grocery items you add or modify
+- Your membership status in the household
+
+4.2 Third Parties
+We do not sell, trade, or rent your personal information to third parties. We may share information only in the following circumstances:
+- With your consent
+- To comply with legal obligations
+- To protect our rights, privacy, safety, or property
+
+4.3 Service Providers
+We may employ third-party companies to facilitate our service. These parties have access to your information only to perform tasks on our behalf and are obligated not to disclose or use it for other purposes.
+
+5. DATA STORAGE AND SECURITY
+
+5.1 Storage
+Your data is stored on secure servers. The App also stores data locally on your device to enable offline functionality.
+
+5.2 Security
+We implement appropriate technical and organizational measures to protect your personal information, including:
+- Encrypted data transmission (HTTPS/TLS)
+- Secure password hashing
+- Access controls and authentication
+
+5.3 Data Retention
+We retain your data for as long as your account is active. You may request deletion of your account and associated data at any time.
+
+6. YOUR RIGHTS AND CHOICES
+
+You have the right to:
+- Access the personal information we hold about you
+- Correct inaccurate information
+- Delete your account and associated data
+- Export your data
+- Opt out of non-essential communications
+
+To exercise these rights, please contact us using the information provided below.
+
+7. CHILDREN'S PRIVACY
+
+Ordrly is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
+
+8. OFFLINE FUNCTIONALITY
+
+Ordrly supports offline use. Data created while offline is stored locally on your device and synchronized with our servers when connectivity is restored. Local data remains on your device until you delete the App or clear its data.
+
+9. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the App and updating the "Last Updated" date. You are advised to review this Privacy Policy periodically for any changes.
+
+10. CONTACT US
+
+If you have any questions about this Privacy Policy or our data practices, please contact us at:
+
+Email: privacy@xifer.us
+
+11. CALIFORNIA RESIDENTS
+
+If you are a California resident, you may have additional rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information we collect and how it is used, and the right to request deletion of your personal information.
+
+12. EUROPEAN USERS
+
+If you are located in the European Economic Area (EEA), you have certain rights under the General Data Protection Regulation (GDPR), including the right to access, rectify, or erase your personal data, and the right to data portability. Our legal basis for processing your information is your consent and our legitimate interest in providing and improving the App.
+
+---
+
+By using Ordrly, you acknowledge that you have read and understood this Privacy Policy.
